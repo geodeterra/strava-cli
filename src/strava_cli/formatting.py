@@ -23,8 +23,8 @@ def format_duration(seconds: int) -> str:
     minutes = (seconds % 3600) // 60
     secs = seconds % 60
     if hours > 0:
-        return f"{hours}h {minutes:02d}m {secs:02d}s"
-    return f"{minutes}m {secs:02d}s"
+        return f"{int(hours)}h {int(minutes):02d}m {int(secs):02d}s"
+    return f"{int(minutes)}m {int(secs):02d}s"
 
 
 def format_pace(meters: float, seconds: int) -> str:
